@@ -1,0 +1,16 @@
+[project]
+name = "token-plan-agent-demo"
+version = "0.1.0"
+description = "A small multi-agent codebase assessment demo for token access applications."
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [{ name = "crjssy" }]
+license = { text = "MIT" }
+
+[project.scripts]
+token-plan-agent = "token_plan_agent.cli:main"
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
+
